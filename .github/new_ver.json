@@ -32,10 +32,10 @@
       "creation_time": "2026-11-25T12:39:32Z"
     },
     "app-admin/scaleway-cli": {
-      "version": "2.67.0",
-      "gitref": "refs/tags/v2.67.0",
-      "url": "https://github.com/scaleway/scaleway-cli/releases/tag/v2.67.0",
-      "creation_time": "2026-11-23T14:34:43Z"
+      "version": "2.68.0",
+      "gitref": "refs/tags/v2.68.0",
+      "url": "https://github.com/scaleway/scaleway-cli/releases/tag/v2.68.0",
+      "creation_time": "2026-11-30T10:33:59Z"
     },
     "app-admin/terraform": {
       "version": "1.17.2",
