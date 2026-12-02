@@ -106,7 +106,7 @@ src_install() {
 	insinto /usr/share/polkit-1/actions
 	doins crates/nym-ipc/.pkg/com.nymvpn.vpnd.unix-access.policy
 
-	systemd_dounit crates/nym-vpnd/.pkg/aur/nym-vpnd.service
+	systemd_dounit crates/nym-vpnd/linux/unit-scripts/nym-vpnd.service
 	newinitd "${FILESDIR}"/nym-vpnd.initd nym-vpnd
 }
 
