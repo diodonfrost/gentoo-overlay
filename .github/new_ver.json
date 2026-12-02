@@ -2,52 +2,52 @@
   "version": 2,
   "data": {
     "app-accessibility/handy": {
-      "version": "0.10.0",
-      "gitref": "refs/tags/v0.10.0",
-      "url": "https://github.com/cjpais/Handy/releases/tag/v0.10.0",
-      "creation_time": "2026-11-02T13:13:42Z"
+      "version": "0.10.2",
+      "gitref": "refs/tags/v0.10.2",
+      "url": "https://github.com/cjpais/Handy/releases/tag/v0.10.2",
+      "creation_time": "2026-11-24T06:28:41Z"
     },
     "app-admin/helm": {
-      "version": "4.3.1",
-      "gitref": "refs/tags/v4.3.1",
-      "url": "https://github.com/helm/helm/releases/tag/v4.3.1",
-      "creation_time": "2026-10-15T01:08:37Z"
+      "version": "4.3.2",
+      "gitref": "refs/tags/v4.3.2",
+      "url": "https://github.com/helm/helm/releases/tag/v4.3.2",
+      "creation_time": "2026-11-13T04:53:35Z"
     },
     "app-admin/kubectl": {
-      "version": "1.37.2",
-      "gitref": "refs/tags/v1.37.2",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.2",
-      "creation_time": "2026-10-28T04:37:53Z"
+      "version": "1.37.3",
+      "gitref": "refs/tags/v1.37.3",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
+      "creation_time": "2026-11-25T14:55:41Z"
     },
     "app-admin/packer": {
-      "version": "1.16.2",
-      "gitref": "refs/tags/v1.16.2",
-      "url": "https://github.com/hashicorp/packer/releases/tag/v1.16.2",
-      "creation_time": "2026-10-22T13:30:50Z"
+      "version": "1.16.3",
+      "gitref": "refs/tags/v1.16.3",
+      "url": "https://github.com/hashicorp/packer/releases/tag/v1.16.3",
+      "creation_time": "2026-11-25T10:51:22Z"
     },
     "app-admin/pulumi": {
-      "version": "3.274.0",
-      "gitref": "refs/tags/v3.274.0",
-      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.274.0",
-      "creation_time": "2026-11-04T12:04:08Z"
+      "version": "3.278.0",
+      "gitref": "refs/tags/v3.278.0",
+      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.278.0",
+      "creation_time": "2026-11-25T12:39:32Z"
     },
     "app-admin/scaleway-cli": {
-      "version": "2.65.2",
-      "gitref": "refs/tags/v2.65.2",
-      "url": "https://github.com/scaleway/scaleway-cli/releases/tag/v2.65.2",
-      "creation_time": "2026-10-21T10:07:22Z"
+      "version": "2.68.0",
+      "gitref": "refs/tags/v2.68.0",
+      "url": "https://github.com/scaleway/scaleway-cli/releases/tag/v2.68.0",
+      "creation_time": "2026-11-30T10:33:59Z"
     },
     "app-admin/terraform": {
-      "version": "1.17.1",
-      "gitref": "refs/tags/v1.17.1",
-      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
-      "creation_time": "2026-10-28T18:02:22Z"
+      "version": "1.17.2",
+      "gitref": "refs/tags/v1.17.2",
+      "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
+      "creation_time": "2026-11-11T11:56:51Z"
     },
     "app-admin/terragrunt": {
-      "version": "1.2.1",
-      "gitref": "refs/tags/v1.2.1",
-      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.1",
-      "creation_time": "2026-10-23T18:53:21Z"
+      "version": "1.2.3",
+      "gitref": "refs/tags/v1.2.3",
+      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3",
+      "creation_time": "2026-11-25T16:29:42Z"
     },
     "app-admin/vagrant": {
       "version": "2.4.9",
@@ -68,24 +68,24 @@
       "url": "https://github.com/casey/just/releases/tag/1.59.0"
     },
     "dev-node/bun-bin": {
-      "version": "1.4.4",
-      "gitref": "refs/tags/bun-v1.4.4",
-      "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.4",
-      "creation_time": "2026-10-22T10:11:32Z"
+      "version": "1.4.5",
+      "gitref": "refs/tags/bun-v1.4.5",
+      "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
+      "creation_time": "2026-11-19T08:47:28Z"
     },
     "dev-util/github-cli": {
-      "version": "2.103.3",
-      "gitref": "refs/tags/v2.103.3",
-      "url": "https://github.com/cli/cli/releases/tag/v2.103.3",
-      "creation_time": "2026-10-26T19:20:08Z"
+      "version": "2.106.0",
+      "gitref": "refs/tags/v2.106.0",
+      "url": "https://github.com/cli/cli/releases/tag/v2.106.0",
+      "creation_time": "2026-11-25T22:48:46Z"
     },
     "dev-util/glab": {
-      "version": "1.128.0",
-      "gitref": "refs/tags/v1.128.0",
-      "revision": "519ea19f7d3e9c701a4063f277ae27254bbafdad",
-      "url": "https://gitlab.com/gitlab-org/cli/-/tags/v1.128.0",
-      "creation_time": "2026-11-03T12:07:37.000Z",
-      "revision_creation_time": "2026-11-03T11:07:41.000+00:00"
+      "version": "1.134.0",
+      "gitref": "refs/tags/v1.134.0",
+      "revision": "589b73a5b7ab21689e28cf26176bd5a4b589df16",
+      "url": "https://gitlab.com/gitlab-org/cli/-/tags/v1.134.0",
+      "creation_time": "2026-12-01T12:07:10.000Z",
+      "revision_creation_time": "2026-12-01T10:12:04.000+01:00"
     },
     "dev-util/inspec": {
       "version": "5.24.24",
@@ -94,22 +94,22 @@
       "creation_time": "2026-06-25T13:38:48Z"
     },
     "net-vpn/nym-vpn-app": {
-      "version": "2026.14.0",
-      "gitref": "refs/tags/nym-vpn-v2026.14.0",
-      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.14.0",
-      "creation_time": "2026-10-21T22:41:14Z"
+      "version": "2026.16.1",
+      "gitref": "refs/tags/nym-vpn-v2026.16.1",
+      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.16.1",
+      "creation_time": "2026-11-19T09:50:37Z"
     },
     "net-vpn/nym-vpn-core": {
-      "version": "2026.14.0",
-      "gitref": "refs/tags/nym-vpn-v2026.14.0",
-      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.14.0",
-      "creation_time": "2026-10-21T22:41:14Z"
+      "version": "2026.16.1",
+      "gitref": "refs/tags/nym-vpn-v2026.16.1",
+      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.16.1",
+      "creation_time": "2026-11-19T09:50:37Z"
     },
     "www-client/servo": {
-      "version": "0.7.0",
-      "gitref": "refs/tags/v0.7.0",
-      "url": "https://github.com/servo/servo/releases/tag/v0.7.0",
-      "creation_time": "2026-10-05T18:32:02Z"
+      "version": "0.8.0",
+      "gitref": "refs/tags/v0.8.0",
+      "url": "https://github.com/servo/servo/releases/tag/v0.8.0",
+      "creation_time": "2026-11-09T12:29:13Z"
     }
   }
 }
