@@ -16,7 +16,7 @@ SLOT="0"
 KEYWORDS="~amd64 ~arm64"
 RESTRICT="network-sandbox test"
 
-BDEPEND=">=dev-lang/go-1.27"
+BDEPEND=">=dev-lang/go-1.27.4"
 
 src_compile() {
 	ego build \
