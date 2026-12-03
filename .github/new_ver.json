@@ -44,10 +44,10 @@
       "creation_time": "2026-12-02T13:43:10Z"
     },
     "app-admin/terragrunt": {
-      "version": "1.2.3",
-      "gitref": "refs/tags/v1.2.3",
-      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.3",
-      "creation_time": "2026-11-25T16:29:42Z"
+      "version": "1.2.4",
+      "gitref": "refs/tags/v1.2.4",
+      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4",
+      "creation_time": "2026-12-03T13:52:58Z"
     },
     "app-admin/vagrant": {
       "version": "2.4.9",
@@ -94,16 +94,16 @@
       "creation_time": "2026-06-25T13:38:48Z"
     },
     "net-vpn/nym-vpn-app": {
-      "version": "2026.16.1",
-      "gitref": "refs/tags/nym-vpn-v2026.16.1",
-      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.16.1",
-      "creation_time": "2026-11-19T09:50:37Z"
+      "version": "2026.17.0",
+      "gitref": "refs/tags/nym-vpn-v2026.17.0",
+      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.17.0",
+      "creation_time": "2026-12-03T14:18:08Z"
     },
     "net-vpn/nym-vpn-core": {
-      "version": "2026.16.1",
-      "gitref": "refs/tags/nym-vpn-v2026.16.1",
-      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.16.1",
-      "creation_time": "2026-11-19T09:50:37Z"
+      "version": "2026.17.0",
+      "gitref": "refs/tags/nym-vpn-v2026.17.0",
+      "url": "https://github.com/nymtech/nym-vpn-client/releases/tag/nym-vpn-v2026.17.0",
+      "creation_time": "2026-12-03T14:18:08Z"
     },
     "www-client/servo": {
       "version": "0.8.0",
