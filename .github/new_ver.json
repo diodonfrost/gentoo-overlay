@@ -80,12 +80,12 @@
       "creation_time": "2026-11-25T22:48:46Z"
     },
     "dev-util/glab": {
-      "version": "1.134.0",
-      "gitref": "refs/tags/v1.134.0",
-      "revision": "589b73a5b7ab21689e28cf26176bd5a4b589df16",
-      "url": "https://gitlab.com/gitlab-org/cli/-/tags/v1.134.0",
-      "creation_time": "2026-12-01T12:07:10.000Z",
-      "revision_creation_time": "2026-12-01T10:12:04.000+01:00"
+      "version": "1.135.0",
+      "gitref": "refs/tags/v1.135.0",
+      "revision": "97b6c4d8327a8c49a4059d71a4a8fff8c78bec5f",
+      "url": "https://gitlab.com/gitlab-org/cli/-/tags/v1.135.0",
+      "creation_time": "2026-12-03T04:19:12.000Z",
+      "revision_creation_time": "2026-12-03T15:14:09.000+11:00"
     },
     "dev-util/inspec": {
       "version": "5.24.24",
