@@ -8,10 +8,10 @@
       "creation_time": "2026-11-24T06:28:41Z"
     },
     "app-admin/helm": {
-      "version": "4.3.2",
-      "gitref": "refs/tags/v4.3.2",
-      "url": "https://github.com/helm/helm/releases/tag/v4.3.2",
-      "creation_time": "2026-11-13T04:53:35Z"
+      "version": "4.3.3",
+      "gitref": "refs/tags/v4.3.3",
+      "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+      "creation_time": "2026-12-06T22:37:48Z"
     },
     "app-admin/kubectl": {
       "version": "1.37.3",
