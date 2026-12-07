@@ -1,5 +1,5 @@
 {
-  "app-accessibility/handy": "0.10.2",
+  "app-accessibility/handy": "0.10.3",
   "app-admin/helm": "4.3.3",
   "app-admin/kubectl": "1.37.3",
   "app-admin/packer": "1.16.3",
