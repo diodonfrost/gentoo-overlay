@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "app-accessibility/handy": {
-      "version": "0.10.2",
-      "gitref": "refs/tags/v0.10.2",
-      "url": "https://github.com/cjpais/Handy/releases/tag/v0.10.2",
-      "creation_time": "2026-11-24T06:28:41Z"
+      "version": "0.10.3",
+      "gitref": "refs/tags/v0.10.3",
+      "url": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+      "creation_time": "2026-12-07T15:52:37Z"
     },
     "app-admin/helm": {
       "version": "4.3.3",
