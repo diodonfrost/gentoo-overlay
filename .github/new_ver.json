@@ -14,10 +14,10 @@
       "creation_time": "2026-12-06T22:37:48Z"
     },
     "app-admin/kubectl": {
-      "version": "1.37.3",
-      "gitref": "refs/tags/v1.37.3",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
-      "creation_time": "2026-11-25T14:55:41Z"
+      "version": "1.37.4",
+      "gitref": "refs/tags/v1.37.4",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+      "creation_time": "2026-12-09T00:34:31Z"
     },
     "app-admin/packer": {
       "version": "1.16.3",
