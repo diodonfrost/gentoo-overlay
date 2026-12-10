@@ -12,7 +12,7 @@
   "dev-build/just": "1.59.0",
   "dev-node/bun-bin": "1.4.5",
   "dev-util/github-cli": "2.106.1",
-  "dev-util/glab": "1.137.0",
+  "dev-util/glab": "1.138.0",
   "dev-util/inspec": "5.24.24",
   "net-vpn/nym-vpn-app": "2026.17.0",
   "net-vpn/nym-vpn-core": "2026.17.0",
