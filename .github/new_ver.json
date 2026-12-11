@@ -106,10 +106,10 @@
       "creation_time": "2026-12-03T14:18:08Z"
     },
     "www-client/servo": {
-      "version": "0.8.0",
-      "gitref": "refs/tags/v0.8.0",
-      "url": "https://github.com/servo/servo/releases/tag/v0.8.0",
-      "creation_time": "2026-11-09T12:29:13Z"
+      "version": "0.9.0",
+      "gitref": "refs/tags/v0.9.0",
+      "url": "https://github.com/servo/servo/releases/tag/v0.9.0",
+      "creation_time": "2026-12-11T09:38:23Z"
     }
   }
 }
