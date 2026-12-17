@@ -74,10 +74,10 @@
       "creation_time": "2026-11-19T08:47:28Z"
     },
     "dev-util/github-cli": {
-      "version": "2.107.0",
-      "gitref": "refs/tags/v2.107.0",
-      "url": "https://github.com/cli/cli/releases/tag/v2.107.0",
-      "creation_time": "2026-12-10T22:12:56Z"
+      "version": "2.108.0",
+      "gitref": "refs/tags/v2.108.0",
+      "url": "https://github.com/cli/cli/releases/tag/v2.108.0",
+      "creation_time": "2026-12-16T21:45:37Z"
     },
     "dev-util/glab": {
       "version": "1.140.0",
