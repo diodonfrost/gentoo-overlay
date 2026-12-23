@@ -26,10 +26,10 @@
       "creation_time": "2026-11-25T10:51:22Z"
     },
     "app-admin/pulumi": {
-      "version": "3.282.0",
-      "gitref": "refs/tags/v3.282.0",
-      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.282.0",
-      "creation_time": "2026-12-20T15:23:55Z"
+      "version": "3.283.0",
+      "gitref": "refs/tags/v3.283.0",
+      "url": "https://github.com/pulumi/pulumi/releases/tag/v3.283.0",
+      "creation_time": "2026-12-23T03:22:51Z"
     },
     "app-admin/scaleway-cli": {
       "version": "2.69.0",
